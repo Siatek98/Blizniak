@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- lewy panel -->
+    <path android:fillColor="#5B9BFF"
+        android:pathData="M30,38h10l4,4h10a3,3 0,0 1,3 3v22a3,3 0,0 1,-3 3h-24a3,3 0,0 1,-3 -3v-26a3,3 0,0 1,3 -3z"/>
+    <!-- prawy panel -->
+    <path android:fillColor="#7FD8C6"
+        android:pathData="M56,44h8l4,4h8a3,3 0,0 1,3 3v20a3,3 0,0 1,-3 3h-20a3,3 0,0 1,-3 -3v-24a3,3 0,0 1,3 -3z"/>
+    <!-- strzałki wymiany -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M37,53h14v-3l5,4.5 -5,4.5v-3h-14z"/>
+    <path android:fillColor="#16263F"
+        android:pathData="M73,63h-13v3l-5,-4.5 5,-4.5v3h13z"/>
+</vector>
